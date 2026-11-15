@@ -1073,8 +1073,7 @@
 
 ## 🎁Contact Information  
 
-Email: cy8661@ouc.edu.cn       
-WeChat: caoyuan_0618    
+Email: cy8661@ouc.edu.cn    
 
 
 
