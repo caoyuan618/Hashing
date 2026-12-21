@@ -8,6 +8,8 @@
 ***2016 Proceedings of the IEEE*** Learning to Hash for Indexing Big Data—A Survey[[Paper]](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=7360966)  
 ***2017 TPAMI*** A Survey on Learning to Hash[[Paper]](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=7915742)  
 ***2018 IEEE ACCESS*** Binary Hashing for Approximate Nearest Neighbor Search on Big Data: A Survey[[Paper]](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8170203)  
+***2025 JOS*** Survey on Hash Learning for Large-Scale Image Retrieval[[Paper]](https://www.jos.org.cn/jos/article/abstract/7141)    
+
 
 ### 😄Deep   
 
@@ -98,13 +100,18 @@
   ***2025 AAAI*** Unsupervised Kernel-Based Multi-View Feature Selection with Robust Self-Representation and Binary Hashing(`UKMFS`)[[Paper]](https://ojs.aaai.org/index.php/AAAI/article/view/33900)  
   ***2025 AAAI*** TPCH: Tensor-Interacted Projection and Cooperative Hashing for Multi-View Clustering(`TPCH`)[[Paper]](https://ojs.aaai.org/index.php/AAAI/article/view/35443)[[Code]](https://github.com/jankin-wang/TPCH)  
   ***2025 AAAI*** HaCore: Efficient Coreset Construction with Locality Sensitive Hashing for Vertical Federated Learning(`HaCore`)[[Paper]](https://ojs.aaai.org/index.php/AAAI/article/view/34409)  
+***2025 ICASSP*** CrossHash: Cross-Scale Vision Transformer Hashing for Image Retrieval[[Paper]](https://ieeexplore.ieee.org/document/10890593)      
   ***2025 KDD*** IDentity with Locality: An Ideal Hash for Gene Sequence Search(`IDL`)[[Paper]](https://dl.acm.org/doi/abs/10.1145/3690624.3709233)[[Code]](https://github.com/gaurav16gupta/CKBF)  
   ***2026 TCSVT*** Hierarchical Text-Guided Hashing for Open-World Image Retrieval(`HTH`)[[Paper]](https://ieeexplore-ieee-org-s.otrust.ouc.edu.cn/stamp/stamp.jsp?tp=&arnumber=11339951)  
   ***2026 TCSVT*** SMRFHash: Semantic-Guided Multi-Representation Fusion Hashing for Fine-Grained Image Retrieval(`SMRFHash`)[[Paper]](https://ieeexplore-ieee-org-s.otrust.ouc.edu.cn/stamp/stamp.jsp?tp=&arnumber=11593866)  
   ***2026 TIP*** LP2DH: A Locality-Preserving Pixel-Difference Hashing Framework for Dynamic Texture Recognition(`LP2DH`)[[Paper]](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11643494)[[Code]](https://github.com/drx770/LP2DH)  
   ***2026 TMM*** Multi-Modal Knowledge Distillation Hashing Based on CLIP for Weakly Supervised Image Retrieval(`MKDH`)[[Paper]](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11329168)[[Code]](https://github.com/IMAG-LZY/MKDH)  
   ***2026 TMM*** Text-Guided Unsupervised Hashing with Community Exploration for Image Retrieval(`TGUH`)[[Paper]](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11433051)  
-  ***2026 TPAMI*** Fast and Scalable Hashing-Based Universal Graph Coarsening(`UGC`)[[Paper]](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11454439)[[Code]](https://github.com/katariaMohit/UGC-Universal-Graph-Coarsening/tree/mainUGC)  
+  ***2026 TPAMI*** Fast and Scalable Hashing-Based Universal Graph Coarsening(`UGC`)[[Paper]](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11454439)[[Code]](https://github.com/katariaMohit/UGC-Universal-Graph-Coarsening/tree/mainUGC)     
+***2026 Neurocomputing*** Object-Guided Multi-Granularity Unsupervised Hashing for Image Retrieval[[Paper]](https://doi.org/10.1016/j.neunet.2026.108846)[[Code]](https://github.com/caoyuan618/OMUH)      
+***2026 ICMR*** Self-Supervised Video Hashing with Consistent Short-Term and Long-Range Temporal Modeling[[Paper]](https://doi.org/10.1145/3805622.3810753)       
+***2026 ICASSP*** Video Hashing via Transformer and KAN for Retrieval[[Paper]](https://ieeexplore.ieee.org/document/11463349/)      
+
 
 - #### Deep-Supervised  
 
@@ -250,8 +257,9 @@
   ***2026 ESWA*** Deep Global-Ranking Hashing via Average Precision Approximation for Large-Scale Image retrieval(`DGrH`)[[Paper]](https://www.sciencedirect.com/science/article/pii/S0957417426004707)[[Code]](https://github.com/QinLab-WFU/DGrH)  
   ***2026 ESWA*** Deep Neighborhood-Based Component Proxy Hashing for Large-Scale Image retrieval(`DNCPH`)[[Paper]](https://www.sciencedirect.com/science/article/pii/S0957417426008377)[[Code]](https://github.com/QinLab-WFU/DNCPH)  
   ***2026 Signal Processing*** Deep Semantic Channel Hashing for Large-Scale Image retrieval(`DSCH`)[[Paper]](https://www.sciencedirect.com/science/article/pii/S0923596526000822)[[Code]](https://github.com/QinLab-WFU/DSCH)  
-  ***2026 ESWA*** Deep Attribute-Aware Hashing for Zero-Shot Image Retrieval(`DA2H`)[[Paper]](https://www.sciencedirect.com/science/article/pii/S0957417426014582)[[Code]](https://github.com/QinLab-WFU/DAH)  
-
+  ***2026 ESWA*** Deep Attribute-Aware Hashing for Zero-Shot Image Retrieval(`DA2H`)[[Paper]](https://www.sciencedirect.com/science/article/pii/S0957417426014582)[[Code]](https://github.com/QinLab-WFU/DAH)     
+***2026 AAAI*** Codebook-Centric Deep Hashing: End-to-End Joint Learning of Semantic Hash Centers and Neural Hash Function[[Paper]](https://arxiv.org/abs/2511.12162)[[Code]](https://github.com/iFamilyi/CRH)     
+***2026 AAAI*** Prototype-Based Semantic Consistency Alignment for Domain Adaptive Retrieval[[Paper]](https://arxiv.org/abs/2512.04524)       
 
 
 ### 😄Cross-Modal  
@@ -349,12 +357,25 @@
   ***2025 TCSVT*** PFedLAH: Personalized Federated Learning with Lookahead for Adaptive Cross-Modal Hashing(`PFedLAH`)[[Paper]](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10924221)  
   ***2025 MM*** Unsupervised Adversarial Contrastive Hashing for Cross-Modal Retrieval(`UACH`)[[Paper]](https://doi.org/10.1145/3746252.3761334)  
   ***2025 SPL*** Transformer Based Unsupervised Cross-Modal Hashing for Normal and Remote Sensing Retrieval(`TUCH`)[[Paper]](https://doi.org/10.1109/LSP.2025.3602637)[[Code]](https://github.com/sellaner/TUCH)  
+***2025 NeurIPS*** Neighbor-Aware Contrastive Disambiguation for Cross-Modal Hashing with Redundant Annotations[[Paper]](https://openreview.net/pdf/a417c8839f16378ed364000fa2cf61e3cd5e1c58.pdf)      
+***2025 NeurIPS*** Dynamic Masking and Auxiliary Hash Learning for Enhanced Cross-Modal Retrieval[[Paper]](https://proceedings.neurips.cc/paper_files/paper/2025/hash/32f227c41a0b4e36f65bebb4aeda94a2-Abstract-Conference.html)     
   ***2026 AAAI*** ENHash: Error Notebook-Guided Fine-Grained Learning for Unsupervised Cross-Modal Hashing(`ENHash`)[[Paper]](https://ojs.aaai.org/index.php/AAAI/article/view/39257)  
   ***2026 AAAI*** UDCH: Unsupervised Dynamic Weighted Cluster-Cooperative Hashing for Cross-Modal Retrieval(`UDCH`)[[Paper]](https://doi.org/10.1609/aaai.v40i16.38332)  
   ***2026 MM*** Unsupervised Cross-Modal Semantic Invariance Hashing(`USIH`)[[Paper]](https://doi.org/10.1145/3805622.3810819)  
   ***2026 MM*** Contrastive Multimodal Fusion and Pseudo-Label Method for Unsupervised Cross-Modal Hashing Retrieval(`CMFPL`)[[Paper]](https://doi.org/10.1145/3805622.3810606)  
   ***2026 TIP*** BRAINHash: Brain-Inspired Region-Aligned Interaction Network for Unsupervised Cross-Modal Hashing(`BRAINHash`)[[Paper]](https://doi.org/10.1109/TIP.2026.3719578)  
   ***2026 TMM*** Minimizing Semantic Gap for Accurate Unsupervised Cross-Modal Hashing via Hyperplane-Bit Quantization[[Paper]](https://doi.org/10.1109/TMM.2026.3721343)  
+***2026 CVPR*** Mask to Align, Weight to Disambiguate: Reliable Unsupervised Cross-Modal Hashing with Masked-Weight Contrast[[Paper]](https://openaccess.thecvf.com/content/CVPR2026/papers/Yang_Mask_to_Align_Weight_to_Disambiguate_Reliable_Unsupervised_Cross-Modal_Hashing_CVPR_2026_paper.pdf)      
+***2026 CVPR*** Intra-Class Distribution-Guided Generative Hashing with Neighbor Refinement for Cross-Modal Retrieval[[Paper]](https://openaccess.thecvf.com/content/CVPR2026/papers/Sun_Intra-class_Distribution-guided_Generative_Hashing_with_Neighbor_Refinement_for_Cross-modal_Retrieval_CVPR_2026_paper.pdf)[[Code]](https://github.com/QinLab-WFU/IDGH)       
+***2026 IJCAI*** DSSL-Hash: Dynamic Semantic Structure Learning for Unsupervised Cross-Modal Hashing[[Paper]](https://ijcai.org/proceedings/2026/219)       
+***2026 AAAI*** Adaptive Graph Attention Based Discrete Hashing for Incomplete Cross-Modal Retrieval[[Paper]](https://ojs.aaai.org/index.php/AAAI/citationstylelanguage/get/acs-nano?submissionId=40067)      
+***2026 AAAI*** Polysemic Semantic Instance Network for Cross-Modal Hashing[[Paper]](https://ojs.aaai.org/index.php/AAAI/article/view/42459)[[Code]](https://github.com/QinLab-WFU/DPSIH)      
+***2026 ICML*** Deep Discriminative Structure Proxy Hashing for Cross-Modal Retrieval[[Paper]](https://proceedings.mlr.press/v306/cheng26k.html)[[Code]](https://github.com/QinLab-WFU/DDSPH)
+***2026 ICML*** Robust Self-Reflective Hashing for Cross-Modal Retrieval with Noisy Label[[Paper]](https://icml.cc/virtual/2026/poster/62083)[[Code]](https://github.com/QinLab-WFU/RSH)      
+***2026 NeurIPS*** UGGRH: Unsupervised Generative Completion and Graph-Attention Refinement for Incomplete Cross-Modal Hashing[[Paper]](https://nips.cc/virtual/2026/poster/154876)       
+***2026 NeurIPS*** SING-CH: Scale-Agnostic Lifelong Cross-Modal Hashing via Pairwise Gibbs Normalization on Statistical Manifolds[[Paper]](https://nips.cc/virtual/2026/poster/152413)       
+***2026 NeurIPS*** Decoupled Prototype Contrastive Alignment Hashing for Cross-Modal Retrieval[[Paper]](https://nips.cc/virtual/2026/loc/paris/poster/151599)       
+
 
 - #### Deep-Supervised  
 
@@ -612,7 +633,8 @@
   ***2025 TIP*** Fast Partial-Modal Online Cross-Modal Hashing[[Paper]](https://ieeexplore.ieee.org/document/11079873)[[Code]](https://github.com/DandelionWow/FPO-CMH)  
   ***2025 TIP*** Prospective Layout-Guided Multi-Modal Online Hashing[[Paper]](https://ieeexplore.ieee.org/document/11164571)  
   ***2025 AAAI*** Deep Graph Online Hashing for Multi-Label Image Retrieval(`DGOH`)[[Paper]](https://ojs.aaai.org/index.php/AAAI/article/view/32191)[[Code]](https://github.com/caoyuan57/DGOH)  
-  ***2025 MM*** Online Cross-Modal Hashing with Multi-Level Memory(`OCH-MM`)[[Paper]](https://dl.acm.org/doi/10.1145/3746027.3755665)  
+  ***2025 MM*** Online Cross-Modal Hashing with Multi-Level Memory(`OCH-MM`)[[Paper]](https://dl.acm.org/doi/10.1145/3746027.3755665)      
+***2025 TOMM*** Online Hashing with Discriminative Attribute Embedding[[Paper]](https://doi.org/10.1145/3746641)     
 
 ### 😄Cross-Modal  
 
@@ -675,6 +697,7 @@
   ***2023 TGRS*** Encrypting Hashing Against Localization(`EHaL`)[[Paper]](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10102104)[[Code]](https://github.com/JingpengHan/EHaL)   
   ***2024 TGRS*** Hashing for Retrieving Long-Tailed Distributed Remote Sensing Images(`CIAH`)[[Paper]](https://ieeexplore.ieee.org/document/10418149)   
   ***2025 TGRS*** Cross-Modal Hashing with Feature Semi-Interaction and Semantic Ranking for Remote Sensing Ship Image Retrieval(`FSISR`)[[Paper]](https://github.com/YubinYuan/TLSH-MOT)  
+***2025 GRSL*** Supervised Discriminative Transformer Hashing for Large-Scale Remote Sensing Image Retrieval[[Paper]](https://doi.org/10.1109/LGRS.2025.3585493)      
 
 ### 😄Cross-Modal  
 
@@ -682,7 +705,8 @@
 
   ***2022 ICASSP*** Deep Unsupervised Contrastive Hashing for Large-Scale Cross-Modal Text-Image Retrieval in Remote Sensing(`DUCH`)[[Paper]](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9746251)[[Code1]](https://github.com/smallsmallflypigtang/Deep-Hash-learning-for-Remote-Sensing-Image-Retrieval) [[Code2]](https://git.tu-berlin.de/rsim/duch)  
   ***2022 ICIP*** An Unsupervised Cross-Modal Hashing Method Robust to Noisy Training Image-Text Correspondences in Remote Sensing(`CHNR`)[[Paper]](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9897500)[[Code]](https://git.tu-berlin.de/rsim/chnr)    
-  ***2024 TRSL*** Deep Multiscale Fine-Grained Hashing for Remote Sensing Cross-Modal Retrieval(`DMFH`)[[Paper]](https://ieeexplore.ieee.org/document/10384440)
+  ***2024 TRSL*** Deep Multiscale Fine-Grained Hashing for Remote Sensing Cross-Modal Retrieval(`DMFH`)[[Paper]](https://ieeexplore.ieee.org/document/10384440)     
+***2026 Remote Sensing*** An Efficient Remote Sensing Cross-Modal Retrieval Method Based on Hashing Contrastive Learning[[Paper]](https://www.mdpi.com/2072-4292/18/10/1630)      
 
 - #### Deep-Supervised  
 
@@ -692,7 +716,8 @@
   ***2022 TGRS*** Multisensor Fusion and Explicit Semantic Preserving-Based Deep Hashing for Cross-Modal Remote Sensing Image Retrieval(`MsEspH`)[[Paper]](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9656147)  
   ***2023 TGRS*** Fine Aligned Discriminative Hashing for Remote Sensing Image-Audio Retrieval(`FADH`)[[Paper]](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10106504)    
   ***2024 TGRS*** Cross-Modal Hashing with Feature Semi-Interaction and Semantic Ranking for Remote Sensing Ship Image Retrieval(`FSISR`)[[Paper]](https://ieeexplore.ieee.org/document/10440628)[[Code]]( https://github.com/sunyuxi/FSISR)  
-  ***2025 TGRS*** Hashing for Image Geolocalization of Street Views[[Paper]](https://ieeexplore.ieee.org/document/11153558)  
+  ***2025 TGRS*** Hashing for Image Geolocalization of Street Views[[Paper]](https://ieeexplore.ieee.org/document/11153558)    
+***2026 TGRS*** GraVLM: A Hierarchical Graph-Aligned Vision-Language Model for Cross-Modal Retrieval in Remote Sensing[[Paper]](https://doi.org/10.1109/TGRS.2026.3671643)      
 
 ## 😍Trajectory  
 
@@ -722,6 +747,9 @@
   ***2025 KDD*** Blurred Encoding for Trajectory Representation Learning(`BLUE`)[[Paper]](https://arxiv.org/pdf/2511.13741)[[Code]](https://github.com/slzhou-xy/BLUE)  
   ***2026 AAAI*** Region-Point Joint Representation for Effective Trajectory Similarity Learning(`RePo`)[[Paper]](https://ojs.aaai.org/index.php/AAAI/article/view/38571)  
   ***2026 AAAI*** Self-Supervised Cross-City Trajectory Representation Learning Based on Meta-Learning(`MetaTRL`)[[Paper]](https://ojs.aaai.org/index.php/AAAI/article/view/38658)  
+***2026 AAAI*** MovSemCL: Movement-Semantics Contrastive Learning for Trajectory Similarity[[Paper]](https://arxiv.org/abs/2511.12061)[[Code]](https://github.com/ryanlaics/MovSemCL)      
+***2026 KDD*** REFINE: Trajectory Representation Learning via Closed-Loop Transcription[[Paper]](https://dl.acm.org/doi/10.1145/3770855.3817866)[[Code]](https://github.com/Sean-Bin-Yang/REFINE)       
+***2026 KDD*** LATTE: Learning Adaptive Segmentation for Efficient and Effective Trajectory Similarity Learning[[Paper]](https://dl.acm.org/doi/10.1145/3770855.3817880)[[Code]](https://github.com/jlliRUC/LATTE)       
 
 ### 😄Road(Non-hashing)   
 
@@ -735,7 +763,8 @@
   ***2023 ICDE*** Self-Supervised Trajectory Representation Learning with Temporal Regularities and Travel Semantics(`START`）[[Paper]](https://ieeexplore.ieee.org/abstract/document/10184736) [[Code]](https://github.com/aptx1231/START)  
   ***2025 KDD*** Grid and Road Expressions Are Complementary for Trajectory Representation Learning(`GREEN`)[[Paper]](https://dl.acm.org/doi/10.1145/3690624.3709272)[[Code]](https://github.com/slzhou-xy/GREEN)  
   ***2026 TKDE*** Capturing Context-Aware Route Choice Semantics for Trajectory Representation Learning(`CORE`)[[Paper]](https://ieeexplore.ieee.org/abstract/document/11592601)[[Code]](https://github.com/caoji2001/CORE)  
-  ***2026 ICDE*** Robust Spatial-Temporal Similar Trajectory Search via Structure-Enhanced Domain-Invariant Learning(`RoTraj`)[[Paper]](https://ieeexplore.ieee.org/abstract/document/11629533)[[Code]](https://anonymous.4open.science/r/RoTraj5022)  
+  ***2026 ICDE*** Robust Spatial-Temporal Similar Trajectory Search via Structure-Enhanced Domain-Invariant Learning(`RoTraj`)[[Paper]](https://ieeexplore.ieee.org/abstract/document/11629533)[[Code]](https://anonymous.4open.science/r/RoTraj5022)     
+***2026 AAAI*** TrajAgg: Dual-Scale Feature Aggregation with Hybrid Training for Trajectory Similarity Computation in Free Space[[Paper]](https://ojs.aaai.org/index.php/AAAI/article/view/38675)[[Code]](https://github.com/zhx66741/TrajAgg)       
 
 ## 😍Attack     
 
@@ -747,7 +776,9 @@
   ***2021 ICMR*** A Smart Adversarial Attack on Deep Hashing Based Image Retrieval(`SDHA`)[[Paper]](https://dl.acm.org/doi/abs/10.1145/3460426.3463640)     
   ***2023 WWW*** CgAT: Center-Guided Adversarial Training for Deep Hashing-Based Retrieval(`CgAT`)[[Paper]](https://dl.acm.org/doi/abs/10.1145/3543507.3583369)[[Code]](https://github.com/xunguangwang/CgAT)    
   ***2024 AAAI*** Once and for All: Universal Transferable Adversarial Perturbation Against Deep Hashing-Based Facial Image Retrieval(`UTAP`)[[Paper]](https://ojs.aaai.org/index.php/AAAI/article/view/28319)[[Code]](https://github.com/t2222l/UTAP)  
-  ***2025 TCSVT*** Toward a Universal, Transferable, and Robust Adversarial Perturbation Framework Against Deep Hashing-Based Facial Image Retrieval(`UTAP++`)[[Paper]](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10908403)  
+  ***2025 TCSVT*** Toward a Universal, Transferable, and Robust Adversarial Perturbation Framework Against Deep Hashing-Based Facial Image Retrieval(`UTAP++`)[[Paper]](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10908403)    
+***2025 TIFS*** DarkHash: A Data-Free Backdoor Attack against Deep Hashing[[Paper]](https://doi.org/10.1109/TIFS.2025.3593813)     
+
 
 - #### Targeted  
 
@@ -762,7 +793,8 @@
   ***2024 MMAsia*** Targeted Transferable Attack Against Deep Hashing Retrieval(`TTA-GAN`)[[Paper]](https://dl.acm.org/doi/abs/10.1145/3595916.3626420)  
   ***2025 TMM*** Clean Image May Be Dangerous: Data Poisoning Attacks Against Deep Hashing(`PADHASH`)[[Paper]](https://arxiv.org/abs/2503.21236)   
   ***2025 AAAI*** HUANG: A Robust Diffusion Model-Based Targeted Adversarial Attack Against Deep Hashing Retrieval(`HUANG`)[[Paper]](https://ojs.aaai.org/index.php/AAAI/article/view/32377)  
-  ***2025 TIFS*** All Points Guided Adversarial Generator for Targeted Attack Against Deep Hashing Retrieval(`APGA`)[[Paper]](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10854600)[[Code]](https://github.com/rongxintu3/APGA)  
+  ***2025 TIFS*** All Points Guided Adversarial Generator for Targeted Attack Against Deep Hashing Retrieval(`APGA`)[[Paper]](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10854600)[[Code]](https://github.com/rongxintu3/APGA)     
+***2026 IJCAI*** Targeted Deep Hashing Attack via Contrastive Latent Diffusion[[Paper]](https://ijcai.org/proceedings/2026/220)     
 
 ### 😄Cross-Modal
 
@@ -778,7 +810,8 @@
   ***2023 TCSVT*** Targeted Adversarial Attack Against Deep Cross-Modal Hashing Retrieval(`TA-DCH`)[[Paper]](https://ieeexplore.ieee.org/abstract/document/10090409)[[Code]](https://github.com/tswang0116/TA-DCH)  
   ***2024 TMM*** Primary Code Guided Targeted Attack Against Cross-Modal Hashing Retrieval(`PGTA`)[[Paper]](https://ieeexplore.ieee.org/abstract/document/10814650)[[Code]](https://github.com/123ggg-love/PGTA-2023)  
   ***2024 TMM*** Primary Code Guided Targeted Attack Against Cross-Modal Hashing Retrieval(`PGTA`)[[Paper]](https://ieeexplore.ieee.org/abstract/document/10814650)  
-  ***2025 TCSVT*** FPAD: Fuzzy-Prototype-Guided Adversarial Attack and Defense for Deep Cross-Modal Hashing(`FPAD`)[[Paper]](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11145157)[[Code]](https://github.com/yzq131/FPAD)  
+  ***2025 TCSVT*** FPAD: Fuzzy-Prototype-Guided Adversarial Attack and Defense for Deep Cross-Modal Hashing(`FPAD`)[[Paper]](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11145157)[[Code]](https://github.com/yzq131/FPAD)    
+***2026 PR*** MLCA: Multi-Level Correlative Attacks against Deep Cross-Modal Hashing[[Paper]](https://dl.acm.org/doi/abs/10.1016/j.patcog.2026.114124)[[Code]](https://github.com/FunXH/MLCA)   
 
 ## 🛡️Defense
 
@@ -788,12 +821,17 @@
 ***2023 WWW*** CgAT: Center-Guided Adversarial Training for Deep Hashing-Based Retrieval(`CgAT`)[[Paper]](https://dl.acm.org/doi/abs/10.1145/3543507.3583369)[[Code]](https://github.com/xunguangwang/CgAT)  
 ***2023 TIFS*** Semantic-Aware Adversarial Training for Reliable Deep Hashing Retrieval(`SAAT`)[[Paper]](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10189878)[[Code]](https://github.com/xandery-geek/SAAT)  
 ***2025 SIGIR*** Two-Stage Adversarial Training for Deep Hashing via Representation Distillation(`CRDAT`)[[Paper]](https://dl.acm.org/doi/10.1145/3726302.3730103)  
-***2026 TCSVT*** Certified Robustness for Hashing via Randomized Smoothing(`Certified Hashing`)[[Paper]](https://ieeexplore-ieee-org-s.otrust.ouc.edu.cn/stamp/stamp.jsp?tp=&arnumber=11556472)  
+***2026 TCSVT*** Certified Robustness for Hashing via Randomized Smoothing(`Certified Hashing`)[[Paper]](https://ieeexplore-ieee-org-s.otrust.ouc.edu.cn/stamp/stamp.jsp?tp=&arnumber=11556472)     
+***2026 TPAMI*** Deep Supervised Adversarial Robust Hashing for Retrieval[[Paper]](https://doi.org/10.1109/TPAMI.2026.3725315)    
+
 
 ### 😄Cross-Modal 
 
 ***2025 TCSVT*** FPAD: Fuzzy-Prototype-Guided Adversarial Attack and Defense for Deep Cross-Modal Hashing(`FPAD`)[[Paper]](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11145157)[[Code]](https://github.com/yzq131/FPAD)  
 ***2026 TMM*** Hedge Defense-Based Adversarial Robustness for Cross-Modal Deep Hashing Networks(`HD-CMDH`)[[Paper]](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11625984)  
+***2026 AAAI*** DRFGD: Disentangled Representation-Focused Generative Defense for Attack-Tolerant Cross-Modal Hashing[[Paper]](https://ojs.aaai.org/index.php/AAAI/article/view/38659)      
+***2026 ICMR*** Spatial-Frequency Domain Complementary Learning for Robust Cross-Modal Hashing[[Paper]](https://zhougang2020.github.io/papers/ICMR.pdf)      
+
 
 ## 😍Long-Tail     
 
@@ -892,12 +930,15 @@
 ***2023 ICCV*** Automatic Network Pruning via Hilbert-Schmidt Independence Criterion Lasso under Information Bottleneck Principle(`APIB`)[[Paper]](https://openaccess.thecvf.com/content/ICCV2023/papers/Guo_Automatic_Network_Pruning_via_Hilbert-Schmidt_Independence_Criterion_Lasso_under_Information_ICCV_2023_paper.pdf)[[Code]](https://github.com/sunggo/APIB)  
 ***2024 CVPR*** Auto-Train-Once: Controller Network Guided Automatic Network Pruning from Scratch(`ATO`)[[Paper]](https://openaccess.thecvf.com/content/CVPR2024/papers/Wu_Auto-Train-Once_Controller_Network_Guided_Automatic_Network_Pruning_from_Scratch_CVPR_2024_paper.pdf)[[Code]](https://github.com/xidongwu/AutoTrainOnce)  
 ***2024 Arxiv*** AutoDFP：Automatic Data-Free Pruning via Channel Similarity Reconstruction(`AutoDFP`)[[Paper]](https://arxiv.org/pdf/2403.08204?)  
+***2026 ICLR*** Zeros Can Be Informative: Masked Binary U-Net for Image Segmentation on Tensor Cores[[Code]](https://github.com/ChunshuWu/MBU-Net)    
+
 
 ### 😄LLM Pruning
 
 ***2023 ICML*** SparseGPT：Massive Language Models Can Be Accurately Pruned in One-Shot(`SparseGPT`)[[Paper]](https://proceedings.mlr.press/v202/frantar23a/frantar23a.pdf)[[Code]](https://github.com/IST-DASLab/sparsegpt)  
 ***2024 ICLR*** A Simple and Effective Pruning Approach for Large Language Models(`Wanda`)[[Paper]](https://arxiv.org/pdf/2306.11695)[[Code]](https://github.com/locuslab/wanda)  
-***2025 CVPR*** EfficientLLaVA：Generalizable Auto-Pruning for Large Vision-Language Models(`EfficientLLaVA`)[[Paper]](https://openaccess.thecvf.com/content/CVPR2025/papers/Liang_EfficientLLaVA_Generalizable_Auto-Pruning_for_Large_Vision-language_Models_CVPR_2025_paper.pdf)  
+***2025 CVPR*** EfficientLLaVA：Generalizable Auto-Pruning for Large Vision-Language Models(`EfficientLLaVA`)[[Paper]](https://openaccess.thecvf.com/content/CVPR2025/papers/Liang_EfficientLLaVA_Generalizable_Auto-Pruning_for_Large_Vision-language_Models_CVPR_2025_paper.pdf)    
+***2026 ICLR*** Highly Efficient and Effective LLMs with Multi-Boolean Architectures[[Paper]](https://arxiv.org/abs/2505.22811)   
 
 ## 😍Quantization  
 
@@ -959,6 +1000,7 @@
 ***2026 AAAI*** BD-Net: Has Depth-Wise Convolution Ever Been Applied in Binary Neural Networks?(`BD-Net`)[[Paper]](https://ojs.aaai.org/index.php/AAAI/article/download/39416/43377)[[Code]](https://github.com/kacel33/BD-Net)  
 ***2026 Pattern Recognition*** WCFE-Net: Weight Constraint and Flick Enforcement for Improving Performance of Binary Neural Networks(`WCFE-Net`)[[Paper]](https://www.sciencedirect.com/science/article/abs/pii/S0031320325007459)[[Code]](https://github.com/Wang-Shuhuai/WCFE-Net)  
 ***2026 TNNLS*** ABNN: Adaptive-Gating Binary Neural Network with Dynamic Activation Quantization for Industrial Health Status Prediction(`ABNN`)[[Paper]](https://doi.org/10.1109/TNNLS.2025.3577620)  
+***2026 CVPR*** BinaryAttention: One-Bit QK-Attention for Vision and Diffusion Transformers[[Paper]](https://arxiv.org/abs/2603.09582)    
 
 ## 😍LLM Fine-tuning(Non-Hashing)
 
@@ -986,7 +1028,11 @@
 ***2026 TPAMI*** SDPT: Synchronous Dual Prompt Tuning for Visual-Language Pre-Trained Models(`SDPT`)[[Paper]](https://ieeexplore.ieee.org/abstract/document/11516328)[[Code]](https://github.com/wuyongjianCODE/SDPT)  
 ***2026 ICML*** AlignedNorm: Prompting Vision-Language Models via Coupled Prompt Field(`AlignedNorm`)[[Paper]](https://openreview.net/forum?id=aQAWAtrxxe)[[Code]](https://github.com/QByteM/AlignedNorm)  
 ***2026 CVPR*** FedMPT: Federated Multi-Label Prompt Tuning of Vision-Language Models(`FedMPT`)[[Paper]](https://arxiv.org/abs/2605.28347)  
-***2026 CVPR*** LOREAL: Mitigating Low-Resolution Challenges in Vision-Language Models with Attribute-Driven Prompt Self-Distillation(`LOREAL`)[[Paper]](https://openaccess.thecvf.com/content/CVPR2026/papers/Wang_LOREAL_Mitigating_Low-Resolution_Challenges_in_Vision-Language_Models_with_Attribute-driven_Prompt_CVPR_2026_paper.pdf)  
+***2026 CVPR*** LOREAL: Mitigating Low-Resolution Challenges in Vision-Language Models with Attribute-Driven Prompt Self-Distillation(`LOREAL`)[[Paper]](https://openaccess.thecvf.com/content/CVPR2026/papers/Wang_LOREAL_Mitigating_Low-Resolution_Challenges_in_Vision-Language_Models_with_Attribute-driven_Prompt_CVPR_2026_paper.pdf)   
+***2026 CVPR*** Cluster-Aware Neural Collapse Prompt Tuning for Long-Tailed Generalization of Vision-Language Models[[Paper]](https://openaccess.thecvf.com/content/CVPR2026/papers/Guo_Cluster-Aware_Neural_Collapse_Prompt_Tuning_for_Long-Tailed_Generalization_of_Vision-Language_CVPR_2026_paper.pdf)      
+***2026 CVPR*** EvoPrompt: Evolving Prompt Adaptation for Vision-Language Models[[Paper]](https://arxiv.org/abs/2603.09493)     
+***2026 CVPR*** STAR: Test-Time Adaptation Can Enhance Universal Prompt Learning for Vision-Language Models[[Paper]](https://openaccess.thecvf.com/content/CVPR2026/papers/Fu_STAR_Test-Time_Adaptation_Can_Enhance_Universal_Prompt_Learning_for_Vision-Language_CVPR_2026_paper.pdf)     
+
 
 ### 😄Adapter Learning   
 
@@ -1003,7 +1049,12 @@
 ***2025 NeurIPS*** LoRA vs Full Fine-Tuning: An Illusion of Equivalence[[Paper]](https://openreview.net/forum?id=xp7B8rkh7L)  
 ***2025 CVPR*** LDC: Logits DeConfusion with CLIP for Few-Shot Learning(`LDC`)[[Paper]](https://arxiv.org/abs/2504.12104)[[Code]](https://github.com/LiShuo1001/LDC)  
 ***2026 CVPR*** DeAR: Fine-Grained VLM Adaptation by Decomposing Attention Head Roles(`DeAR`)[[Paper]](https://arxiv.org/abs/2603.01111)[[Code]](https://github.com/wellsssssss/DeAR)  
-***2026 TPAMI*** MMA++: Effective Multi-Modal Adaptation for Vision-Language Models(`MMA++`)[[Paper]](https://ieeexplore.ieee.org/abstract/document/11534926)  
+***2026 TPAMI*** MMA++: Effective Multi-Modal Adaptation for Vision-Language Models(`MMA++`)[[Paper]](https://ieeexplore.ieee.org/abstract/document/11534926)    
+***2026 CVPR*** Parameter-Efficient Adaptation for MLLMs via Implicit Modality Decomposition[[Code]](https://github.com/mmffzzz/IMoD)     
+***2026 CVPR*** PACT: Phase-Like Transition Constraints in Adapter-Based Continual Learning of Vision-Language Models[[Paper]](https://openaccess.thecvf.com/content/CVPR2026/papers/Wang_PACT_Phase-Like_Transition_Constraints_in_Adapter-Based_Continual_Learning_of_Vision-Language_CVPR_2026_paper.pdf)[[Code]](https://github.com/xwangrs/PACT-CVPR2026)     
+
+## 😍Agent(Non-Hashing)  
+Waiting...
 
 ## 😍RAG(Non-Hashing)  
 
@@ -1025,6 +1076,15 @@
 ***2026 AAAI*** ArchRAG: Attributed Community-Based Hierarchical Retrieval-Augmented Generation(`ArchRAG`)[[Paper]](https://doi.org/10.1609/aaai.v40i19.38619)  
 ***2026 AAAI*** You Don't Need Pre-Built Graphs for RAG: Retrieval Augmented Generation with Adaptive Reasoning Structures(`LogicRAG`)[[Paper]](https://doi.org/10.1609/aaai.v40i36.40278)  
 ***2026 ACL*** Stable-RAG: Mitigating Retrieval-Permutation-Induced Hallucinations in Retrieval-Augmented Generation[[Paper]](https://aclanthology.org/2026.acl-long.1188/)  
+***2026 ACL*** LegalGraphRAG: Multi-Agent Graph Retrieval-Augmented Generation for Reliable Legal Reasoning[[Paper]](https://aclanthology.org/2026.acl-long.1738.pdf)[[Code]](https://github.com/XMUDeepLIT/LegalGraphRAG)     
+***2026 ACL*** Structure Guided Retrieval-Augmented Generation for Factual Queries[[Paper]](https://aclanthology.org/2026.acl-long.1873.pdf)     
+***2026 ACL*** Beyond Chunks and Graphs: Retrieval-Augmented Generation through Triplet-Driven Thinking[[Paper]](https://arxiv.org/abs/2508.02435)[[Code]](https://github.com/Emory-Melody/T2RAG)     
+***2026 ACL Findings*** MASS-RAG: Multi-Agent Synthesis Retrieval-Augmented Generation[[Paper]](https://aclanthology.org/2026.findings-acl.480/)     
+***2026 ACL Findings*** Detecting Hallucinations in Retrieval-Augmented Generation via Semantic-Level Internal Reasoning Graph[[Paper]](https://aclanthology.org/2026.findings-acl.1385.pdf)     
+***2026 ICLR*** Youtu-GraphRAG: Vertically Unified Agents for Graph Retrieval-Augmented Complex Reasoning[[Paper]](https://arxiv.org/abs/2508.19855)[[Code]](https://github.com/TencentCloudADP/Youtu-GraphRAG)     
+***2026 ICLR*** When to Use Graphs in RAG: A Comprehensive Analysis for Graph Retrieval-Augmented Generation[[Paper]](https://proceedings.iclr.cc/paper_files/paper/2026/file/6c9e01d6cefbbf4cdd265032550e767f-Paper-Conference.pdf)[[Code]](https://github.com/GraphRAG-Bench/GraphRAG-Benchmark)     
+***2026 ACL*** D2Plan: Dual-Agent Dynamic Global Planning for Complex Retrieval-Augmented Reasoning[[Paper]](https://aclanthology.org/2026.acl-long.216/)     
+
 
 ### 😄Multi-Modal
 
@@ -1048,6 +1108,7 @@
   ***2025 ACM MM*** Retrieval-Augmented Image Captioning via Synthesized Entity-Aware Knowledge Representations[[Paper]](https://doi.org/10.1145/3746252.3761265)  
   ***2025 Information Fusion*** Fine-Grained Knowledge Fusion for Retrieval-Augmented Medical Visual Question Answering[[Paper]](https://doi.org/10.1016/j.inffus.2025.103059)  
   ***2026 ACM MM*** PeaCap: Patch-Level Retrieval for Lightweight Retrieval-Augmented Image Captioning[[Paper]](https://doi.org/10.1145/3805712.3809956)  
+***2026 AAAI*** Knowledge Completes the Vision: A Multimodal Entity-Aware Retrieval-Augmented Generation Framework for News Image Captioning[[Paper]](https://ojs.aaai.org/index.php/AAAI/article/view/38200)[[Code]](https://github.com/youxiaoxing/MERGE)   
 
 - #### RAG+Diffusion
 
@@ -1070,10 +1131,9 @@
   ***2026 ACL*** Utility-Oriented Visual Evidence Selection for Multimodal Retrieval-Augmented Generation[[Paper]](https://aclanthology.org/2026.acl-long.1620/)[[Code]](https://github.com/Hcnaeg/utility-mrag)  
   ***2026 MM*** IRAG: Robust Multimodal Retrieval-Augmented Generation via Hazard Separation(`IRAG`)[[Paper]](https://doi.org/10.1145/3774904.3792319)  
   ***2026 MM*** VideoRAG: Retrieval-Augmented Generation with Extreme Long-Context Videos(`VideoRAG`)[[Paper]](https://doi.org/10.1145/3770854.3783944)[[Code]](https://github.com/HKUDS/VideoRAG)     
+***2026 ACL*** MegaRAG: Multimodal Knowledge Graph-Based Retrieval Augmented Generation[[Paper]](https://aclanthology.org/2026.acl-long.2218/)[[Code]](https://github.com/AI-Application-and-Integration-Lab/MegaRAG)    
+***2026 ACL*** MM-BizRAG: Rethinking Multimodal Retrieval-Augmented Generation for General Purpose Enterprise Q&A[[Paper]](https://arxiv.org/abs/2606.04231)     
 
 ## 🎁Contact Information  
 
 Email: cy8661@ouc.edu.cn    
-
-
-
